@@ -1,0 +1,127 @@
+Load map
+Module entry point: 0x00400c9c
+
+Module:  BritishSquare.obj
+ Text segment:  3224 bytes, load point 0x00400000
+ Data segment:  944 bytes, load point 0x10000000
+ Symbols:
+                       Name Section Mode    Value
+             IsTheGameOverO   Text   R   0x004005c0
+             PlayerCantMove   Text   R   0x004007a0
+              threeSpacebar   Data   R   0x10000393
+             IsTheGameOverX   Text   R   0x004005b8
+                       main   Text   RG  0x00400000
+                PlayerOSkip   Text   R   0x004005e8
+                  intro_msg   Data   R   0x10000000
+               playerOTotal   Data   R   0x100001fd
+         PlayerCheckingLoop   Text   R   0x00400770
+                  TERMINATE          A   0x0000000f
+      switchFromTopToBottom   Text   R   0x004000e8
+                PlayerOQuit   Text   R   0x004005d0
+                playerOMove   Data   R   0x100000f4
+                PlayerXSkip   Text   R   0x004005d8
+                        TEN          A   0x0000000a
+                    MAXMOVE          A   0x00000018
+                illegalMove   Data   R   0x1000012b
+                 LeftColumn   Text   R   0x00400b68
+              MiddleSquares   Text   R   0x00400c20
+                 ZeroSquare   Text   R   0x00400990
+           PrintPlayerOQuit   Text   R   0x00400694
+       CheckMiddleStartDone   Text   R   0x004003e4
+                PlayerXQuit   Text   R   0x004005c8
+                playerXMove   Data   R   0x100000bd
+               playerXTotal   Data   R   0x10000208
+                oneSpacebar   Data   R   0x1000038e
+              leftSideBoard   Data   R   0x1000039f
+                playerOQuit   Data   R   0x100001cb
+              PrintRowsLoop   Text   R   0x004000b0
+          PrintThreeXBottom   Text   R   0x00400230
+            s3ToOAsciiValue   Text   R   0x0040083c
+           PrintPlayerXQuit   Text   R   0x00400680
+           TwentyFourSquare   Text   R   0x00400a68
+             PrintThreeXTop   Text   R   0x00400178
+                   READ_INT          A   0x00000005
+                playerXQuit   Data   R   0x100001e4
+           PrintBottomOfRow   Text   R   0x004001c8
+          PrintThreeOBottom   Text   R   0x00400208
+       CheckIfPlayerCanPlay   Text   R   0x00400720
+            PlayerXCantMove   Text   R   0x00400578
+             playerXNoMoves   Data   R   0x10000091
+               TwentySquare   Text   R   0x00400a20
+                 FourSquare   Text   R   0x004009d8
+                  playerTie   Data   R   0x100002ab
+      DoNotPrintSquareBlock   Text   R   0x00400988
+              PlayerOWinner   Text   R   0x004006a8
+                       FOUR          A   0x00000004
+                   PlayGame   Text   R   0x00400318
+               PRINT_STRING          A   0x00000004
+                RightColumn   Text   R   0x00400bc4
+                       FIVE          A   0x00000005
+      DoNotPrintSquareTaken   Text   R   0x00400958
+           topOrBottomBoard   Data   R   0x1000035c
+                        TWO          A   0x00000002
+                    newline   Data   R   0x100003a7
+          ExitPrintRowsLoop   Text   R   0x004002c0
+                  BottomRow   Text   R   0x00400b0c
+                        ONE          A   0x00000001
+               spaceNotOpen   Data   R   0x10000188
+                 TWENTYFIVE          A   0x00000019
+             playerONoMoves   Data   R   0x10000065
+                SquareBlock   Text   R   0x00400960
+               spaceBlocked   Data   R   0x100001aa
+   ExitCheckIfPlayerCanPlay   Text   R   0x004007a8
+           PrintThreeSpaces   Text   R   0x004001a0
+                     InGame   Text   R   0x00400374
+             PrintThreeOTop   Text   R   0x00400150
+           MoveOutOfBoundsO   Text   R   0x00400558
+      PrintTwoDigitOneSpace   Text   R   0x00400258
+              PrintTopOfRow   Text   R   0x0040011c
+             rightSideBoard   Data   R   0x100003a2
+           MoveOutOfBoundsX   Text   R   0x00400538
+                       SKIP          A   0xffffffff
+            RestoreGameRegs   Text   R   0x004006e4
+                IsValidMove   Text   R   0x004007e4
+               ContinueGame   Text   R   0x00400480
+      PrintOneDigitTwoSpace   Text   R   0x0040028c
+                SquareTaken   Text   R   0x00400930
+         betweenRowsOnBoard   Data   R   0x10000375
+                       QUIT          A   0xfffffffe
+                PlayerOTurn   Text   R   0x00400448
+                     TopRow   Text   R   0x00400ab0
+                     buffer   Data   R   0x100003a9
+              PlayerXWinner   Text   R   0x004006bc
+                   ExitGame   Text   R   0x004005f8
+      EndPlayerCheckingLoop   Text   R   0x00400794
+                playerOWins   Data   R   0x10000213
+                  PRINT_INT          A   0x00000001
+                XAsciiValue          A   0x00000058
+                PlayerXTurn   Text   R   0x004003ac
+                  splitLine   Data   R   0x100003a5
+      switchFromBottomToTop   Text   R   0x004000fc
+                 PrintBoard   Text   R   0x00400048
+            PlayerOCantMove   Text   R   0x00400598
+              board_numbers   Data   R   0x100002f8
+                twoSpacebar   Data   R   0x10000390
+            ExitIsValidMove   Text   R   0x004008f4
+                playerXWins   Data   R   0x1000025f
+               MIDDLESQUARE          A   0x0000000c
+                OAsciiValue          A   0x0000004f
+                     threeO   Data   R   0x1000039b
+      ReturnFromPrintingRow   Text   R   0x004000d0
+                        Tie   Text   R   0x004006d0
+        IsValidMoveContinue   Text   R   0x00400844
+            illegalLocation   Data   R   0x1000016b
+                     threeX   Data   R   0x10000397
+  FirstPlayerFirstTurnCheck   Text   R   0x00400510
+                  gameTotal   Data   R   0x10000059
+
+Module:  r2k_startup.obj
+ Text segment:  64 bytes, load point 0x00400c98
+ Data segment:  8 bytes, load point 0x100003b0
+ Symbols:
+                       Name Section Mode    Value
+                __heap_size   Data   RG  0x100003b4
+                  SYS_EXIT2          A   0x00000011
+                   SYS_SBRK          A   0x00000009
+             __r2k__entry__   Text   RG  0x00400c9c
+                 __heap_ptr   Data   RG  0x100003b0
